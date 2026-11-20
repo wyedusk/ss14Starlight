@@ -89,6 +89,7 @@
   - ETO
   - Salvage
   - SalvageLead
+  - Illuminate
 
 - type: accessGroup
   id: Syndicate

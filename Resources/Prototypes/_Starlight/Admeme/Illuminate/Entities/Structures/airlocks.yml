@@ -1,0 +1,36 @@
+- type: entity
+  parent: AirlockGlass
+  id: AirlockIlluminateBasicGlassLocked
+  suffix: Illuminate, Locked
+  components:
+    - type: Sprite
+      sprite: _Starlight/Admeme/Illuminate/Structures/Doors/Airlocks/Glass/illuminate.rsi
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsIlluminate ]
+    - type: Wires
+      layoutId: AirlockIlluminate
+
+- type: entity
+  parent: Airlock
+  id: AirlockIlluminateLocked
+  suffix: Illuminate, Locked
+  components:
+    - type: Sprite
+      sprite: _Starlight/Admeme/Illuminate/Structures/Doors/Airlocks/Standard/illuminate.rsi
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsIlluminate ]
+    - type: Wires
+      layoutId: AirlockIlluminate
+
+- type: entity
+  parent: AirlockGlassShuttle
+  id: AirlockGlassShuttleIlluminateLocked
+  suffix: Glass, Docking, Illuminate, Locked
+  components:
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsIlluminate ]
+    - type: Wires
+      layoutId: AirlockIlluminate

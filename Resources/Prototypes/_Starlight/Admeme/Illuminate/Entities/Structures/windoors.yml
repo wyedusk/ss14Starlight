@@ -1,0 +1,10 @@
+- type: entity
+  parent: WindoorSecure
+  id: WindoorSecureIlluminateLocked
+  suffix: Illuminate, Locked
+  components:
+    - type: ContainerFill
+      containers:
+        board: [ DoorElectronicsIlluminate ]
+    - type: Wires
+      layoutId: AirlockIlluminate

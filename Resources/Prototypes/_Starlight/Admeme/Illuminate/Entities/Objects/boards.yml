@@ -1,0 +1,7 @@
+- type: entity
+  parent: DoorElectronics
+  id: DoorElectronicsIlluminate
+  suffix: Illuminate, Locked
+  components:
+    - type: AccessReader
+      access: [["Illuminate"]]
