@@ -1,0 +1,10 @@
+- type: entity
+  parent: [ClothingOuterStorageBase, ClothingOuterBaseWinter] # Starlight
+  id: ClothingOuterCoatIlluminateTrench
+  name: Illuminate trenchcoat
+  description: A trenchcoat typically worn by Illuminate members.
+  components:
+  - type: Sprite
+    sprite: _Starlight/Admeme/Illuminate/Entities/Clothing/OuterClothing/Coats/illuminatetrench.rsi
+  - type: Clothing
+    sprite: _Starlight/Admeme/Illuminate/Entities/Clothing/OuterClothing/Coats/illuminatetrench.rsi
