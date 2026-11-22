@@ -1,0 +1,1 @@
+contraband-type-illuminate = Illuminate

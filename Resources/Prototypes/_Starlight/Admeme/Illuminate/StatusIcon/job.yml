@@ -1,0 +1,8 @@
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIlluminateRepresentative
+  icon:
+    sprite: /Textures/_Starlight/Admeme/Illuminate/Interface/job_icons.rsi
+    state: IlluminateRepresentative
+  jobName: job-name-illuminate-representative
+  allowSelection: false

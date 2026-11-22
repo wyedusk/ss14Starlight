@@ -1,0 +1,15 @@
+- type: entity
+  parent: [DoorRemoteDefault, BaseIlluminateContraband]
+  id: DoorRemoteIlluminate
+  name: Illuminate door remote
+  components:
+  - type: Sprite
+    layers:
+    - state: door_remotebase
+    - state: door_remotelightscolour
+      color: "#e58116"
+    - state: door_remotescreencolour
+      color: "#ba6103"
+  - type: Access
+    tags:
+    - Illuminate

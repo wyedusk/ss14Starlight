@@ -1,0 +1,49 @@
+- type: entity
+  parent: [ BasePDA, BaseIlluminateContraband ]
+  id: IlluminatePDA
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: Objects/Devices/pda.rsi
+    layers:
+    - sprite: _Starlight/Admeme/Illuminate/Objects/pda.rsi
+      map: [ "enum.PdaVisualLayers.Base" ]
+      state: "illuminate"
+    - state: "light_overlay"
+      map: [ "enum.PdaVisualLayers.Flashlight" ]
+      shader: "unshaded"
+      visible: false
+    - state: "id_overlay"
+      map: [ "enum.PdaVisualLayers.IdLight" ]
+      shader: "unshaded"
+      visible: false
+  - type: Icon
+    sprite: _Starlight/Admeme/Illuminate/Objects/pda.rsi
+    state: illuminate
+  - type: Appearance
+    appearanceDataInit:
+      enum.PdaVisuals.PdaType: "pda-illuminate"
+  - type: PdaBorderColor
+    accentVColor: "#d7d7d0"
+    borderColor: "#e17900"
+  - type: CartridgeLoader
+    uiKey: enum.PdaUiKey.Key
+    preinstalled:
+      - CrewManifestCartridge
+      - NotekeeperCartridge
+      - NanoTaskCartridge
+      - NewsReaderCartridge
+      - AstroNavCartridge
+      - NanoChatCartridge
+  - type: Tag
+    tags:
+      - DoorBumpOpener
+
+- type: entity
+  parent: IlluminatePDA
+  id: IlluminatePDARepresentative
+  name: Illuminate representative PDA
+  description: PDA issued to Illuminate representatives.
+  components:
+  - type: Pda
+    id: IlluminateIDCardRepresentative

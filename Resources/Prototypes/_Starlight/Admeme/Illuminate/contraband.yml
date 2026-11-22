@@ -1,0 +1,7 @@
+- type: entity
+  id: BaseIlluminateContraband
+  parent: BaseRestrictedContraband
+  abstract: true
+  components:
+  - type: Contraband
+    contrabandType: Illuminate
