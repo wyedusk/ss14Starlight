@@ -1,0 +1,33 @@
+- type: entity
+  parent: ComputerComms
+  id: ComputerCommsIlluminate
+  name: Illuminate communications console
+  description: A computer used to make announcements to the nearest station on behalf of the Illuminate.
+  components:
+    - type: Sprite
+      layers:
+        - map: ["computerLayerBody"]
+          state: computer
+        - map: ["computerLayerKeyboard"]
+          state: generic_keyboard
+        - map: ["computerLayerScreen"]
+          sprite: _Starlight/Admeme/Illuminate/Structures/Machines/computers.rsi
+          state: comm-illuminate
+        - map: ["computerLayerKeys"]
+          state: generic_keys
+        - map: [ "enum.WiresVisualLayers.MaintenancePanel" ]
+          state: generic_panel_open
+    - type: AccessReader
+      access: [[ "Illuminate" ]]
+    - type: CommunicationsConsole
+      title: comms-console-announcement-title-illuminate
+      sound: /Audio/_Starlight/Announcements/announce2.ogg
+      color: "#ff8300"
+      settableAlertLevels: []
+      global: true
+      canBroadcast: false
+      canShuttle: false
+    - type: PointLight
+      radius: 2.5
+      energy: 1.5
+      color: "#ff8300"
