@@ -1,0 +1,14 @@
+- type: entity
+  id: LockerIlluminate
+  parent: LockerBaseSecure
+  name: Illuminate locker
+  components:
+  - type: Appearance
+  - type: Sprite
+    sprite: _Starlight/Admeme/Illuminate/Structures/Storage/closet.rsi
+  - type: EntityStorageVisuals
+    stateBaseClosed: illuminate
+    stateDoorOpen: illuminate_open
+    stateDoorClosed: illuminate_door
+  - type: AccessReader
+    access: [["Illuminate"]]

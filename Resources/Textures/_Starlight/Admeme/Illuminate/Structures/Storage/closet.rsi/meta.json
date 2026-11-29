@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Illuminate locker textures made by wyedusk (GitHub), general locker textures from Textures/_Starlight/Structures/Storage/closet.rsi",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "welded"
+        },
+        {
+            "name": "sparking"
+        },
+        {
+            "name": "panel_open"
+        },
+        {
+            "name": "locked"
+        },
+        {
+            "name": "unlocked"
+        },
+
+        {
+            "name": "illuminate"
+        },
+        {
+            "name": "illuminate_door"
+        },
+        {
+            "name": "illuminate_open"
+        }
+    ]
+}
